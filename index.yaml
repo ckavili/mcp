@@ -3,6 +3,29 @@ entries:
   canopy-mcp-calendar:
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-29T10:21:22.174901452Z"
+    description: A Helm chart for Canopy AI Calendar System at RDU
+    digest: f36b38eaf5950a05da6b08b21b0f25a7c5e8e0ede34b4e66fd0aac26acc9258f
+    home: https://github.com/rhoai-genaiops/mcp
+    icon: https://cdn-icons-png.flaticon.com/512/1067/1067374.png
+    keywords:
+    - calendar
+    - university
+    - mcp
+    - ai
+    maintainers:
+    - name: ckavili
+    - name: RHRolun
+    - name: rcarrata
+    name: canopy-mcp-calendar
+    sources:
+    - https://github.com/rhoai-genaiops/mcp
+    type: application
+    urls:
+    - https://github.com/ckavili/mcp/releases/download/canopy-mcp-calendar-1.0.6/canopy-mcp-calendar-1.0.6.tgz
+    version: 1.0.6
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2026-01-08T08:48:45.426878217Z"
     description: A Helm chart for Canopy AI Calendar System at RDU
     digest: d9d4844fe3be2dcb2e40f5e2994ae83b104ee87ef3123cc579b1e37ac233db2f
@@ -114,4 +137,4 @@ entries:
     urls:
     - https://github.com/rhoai-genaiops/mcp/releases/download/canopy-mcp-calendar-1.0.0/canopy-mcp-calendar-1.0.0.tgz
     version: 1.0.0
-generated: "2026-01-08T08:48:45.426905889Z"
+generated: "2026-12-29T10:21:22.174926894Z"
